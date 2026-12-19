@@ -689,6 +689,151 @@
       "status": "added",
       "reason": "preprint; Simhal first author (Europe PMC PPR1345269; MSK co-authors)",
       "date": "2026-10-31"
+    },
+    {
+      "url": "https://doi.org/10.64898/2026.12.13.26370313",
+      "people": [
+        "simhal",
+        "deasy"
+      ],
+      "status": "added",
+      "reason": "preprint; Simhal first author, Deasy co-author (Europe PMC PPR1393493)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1002/mp.70701",
+      "people": [
+        "deasy"
+      ],
+      "status": "added",
+      "reason": "Deasy senior author (Europe PMC MED 42904475)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41409-026-03094-7",
+      "people": [
+        "nayak"
+      ],
+      "status": "excluded",
+      "reason": "Nayak L is a different person (no MSK Medical Physics affiliation or Deasy co-authorship)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1182/hematology.2026000848",
+      "people": [
+        "nayak"
+      ],
+      "status": "excluded",
+      "reason": "Nayak L is a different person (no MSK Medical Physics affiliation or Deasy co-authorship)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1021/acsabm.6c02132",
+      "people": [
+        "nayak"
+      ],
+      "status": "excluded",
+      "reason": "Nayak L is a different person (no MSK Medical Physics affiliation or Deasy co-authorship)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1177/15578100261499499",
+      "people": [
+        "nayak"
+      ],
+      "status": "excluded",
+      "reason": "Nayak L is a different person (no MSK Medical Physics affiliation or Deasy co-authorship)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.htct.2026.108545",
+      "people": [
+        "nayak"
+      ],
+      "status": "excluded",
+      "reason": "Nayak L is a different person (no MSK Medical Physics affiliation or Deasy co-authorship)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1093/neuonc/noag262",
+      "people": [
+        "nayak"
+      ],
+      "status": "excluded",
+      "reason": "Nayak L is a different person (no MSK Medical Physics affiliation or Deasy co-authorship)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.gim.2026.102833",
+      "people": [
+        "grange"
+      ],
+      "status": "excluded",
+      "reason": "Grange D on a medical-genetics consortium paper is a different person (no Deasy/Weistuch co-authorship or MSK affiliation)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.aef0738",
+      "people": [
+        "chen-xinan"
+      ],
+      "status": "excluded",
+      "reason": "Chen X is a different person (no MSK Medical Physics affiliation, Deasy co-authorship or optimal-mass-transport link)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1038/s43018-026-01281-5",
+      "people": [
+        "chen-xinan"
+      ],
+      "status": "excluded",
+      "reason": "Chen X is a different person (no MSK Medical Physics affiliation, Deasy co-authorship or optimal-mass-transport link)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-026-03416-z",
+      "people": [
+        "chen-xinan"
+      ],
+      "status": "excluded",
+      "reason": "Chen X is a different person (no MSK Medical Physics affiliation, Deasy co-authorship or optimal-mass-transport link)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41588-026-02874-7",
+      "people": [
+        "chen-xinan"
+      ],
+      "status": "excluded",
+      "reason": "Chen X is a different person (no MSK Medical Physics affiliation, Deasy co-authorship or optimal-mass-transport link)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1158/1078-0432.ccr-25-4865",
+      "people": [
+        "chen-xinan"
+      ],
+      "status": "excluded",
+      "reason": "Chen X is a different person (no MSK Medical Physics affiliation, Deasy co-authorship or optimal-mass-transport link)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1016/s1470-2045(26)00347-5",
+      "people": [
+        "chen-xinan"
+      ],
+      "status": "excluded",
+      "reason": "Chen X is a different person (no MSK Medical Physics affiliation, Deasy co-authorship or optimal-mass-transport link)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.12688/hrbopenres.14558.1",
+      "people": [
+        "deasy"
+      ],
+      "status": "excluded",
+      "reason": "Deasy P (Ireland) is a different person",
+      "date": "2026-12-18"
     }
   ]
 }

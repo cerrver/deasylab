@@ -1,9 +1,63 @@
 {
   "_note": "Deasy Lab 'Lab News' feed: every publication (journal papers and preprints) and every news item from the last two years that includes Joseph O. Deasy or a current lab trainee (data/lab-members.json) as an author or subject. Items are appended by the weekly scheduled task after verification (each must have a direct URL). Separate from the complete publication archive (data/papers.json).",
-  "updated": "2026-10-31",
+  "updated": "2026-12-18",
   "window": "rolling 24 months on the site; older items kept and shown via 'Show older items'",
   "windowMonths": 24,
   "items": [
+    {
+      "id": "paper-10-64898-2026-12-13-26370313",
+      "type": "paper",
+      "title": "Predicting progression in smoldering multiple myeloma: a dynamic AI model that updates risk at every clinical visit",
+      "date": "2026-12-15",
+      "venue": "medRxiv (preprint)",
+      "url": "https://doi.org/10.64898/2026.12.13.26370313",
+      "doi": "10.64898/2026.12.13.26370313",
+      "authorsShort": "Simhal AK, Firestone RS, Maeng CV, ... Hultcrantz M",
+      "people": [
+        {
+          "id": "simhal",
+          "role": "first author"
+        },
+        {
+          "id": "deasy",
+          "role": "co-author"
+        }
+      ],
+      "summary": "People with smoldering multiple myeloma are followed closely because some will progress to active myeloma, yet current risk tools rely on a single snapshot or a few preset time points. Using 408 patients from Memorial Sloan Kettering and 1,044 from a Danish national cohort, the authors developed and externally validated CALM (Cancer AI Longitudinal Modeling), an AI model that updates each patient's progression risk every three months as new laboratory results arrive; its concordance index was 0.83 in the development cohort and 0.80 in the Danish cohort when applied unchanged (0.82 after local fine-tuning). The model comes with an interactive dashboard showing which laboratory values drive each risk estimate, and could support surveillance schedules tailored to risk using routinely collected data.",
+      "added": "2026-12-18",
+      "flag": null,
+      "source": "europepmc:PPR1393493",
+      "authors": "Simhal AK, Firestone RS, Maeng CV, Werling M, Akhlaghi T, Miller K, Garces J, Maclachlan KH, Mailankody S, Hassoun H, Shah UA, Korde N, Tan CR, Rajeeve S, Hashmi H, Lesokhin AM, Niemann CU, Maura F, Usmani SZ, Thorsteinsdottir S, Deasy JO, Hultcrantz M.",
+      "year": 2026,
+      "volume": null,
+      "issue": null,
+      "pages": null
+    },
+    {
+      "id": "paper-10-1002-mp-70701",
+      "type": "paper",
+      "title": "Artificial intelligence apps for medical image analysis using pyCERR and cancer genomics cloud",
+      "date": "2026-11-01",
+      "venue": "Med Phys",
+      "url": "https://doi.org/10.1002/mp.70701",
+      "doi": "10.1002/mp.70701",
+      "authorsShort": "Apte AP, LoCastro E, Iyer A, ... Deasy JO",
+      "people": [
+        {
+          "id": "deasy",
+          "role": "last/senior author"
+        }
+      ],
+      "summary": "This paper presents an open software resource for building reproducible, ready-to-run AI analyses of radiology and radiotherapy images. It pairs pyCERR, an open-source Python toolkit for image processing, AI-based segmentation, radiomics (validated against the IBSI reference values), dose-volume features and outcome models, with the NCI-funded Cancer Genomics Cloud, so that containerized workflows run identically in the cloud and on local hardware. A public project already offers apps for organ-at-risk and lung-nodule segmentation that can be run from a web browser or through an API, and imaging results can be combined there with genomic and proteomic data.",
+      "added": "2026-12-18",
+      "flag": null,
+      "source": "europepmc:42904475",
+      "authors": "Apte AP, LoCastro E, Iyer A, Elguindi S, Jiang J, Thor M, Oh JH, Veeraraghavan H, Shukla-Dave A, Deasy JO.",
+      "year": 2026,
+      "volume": "53",
+      "issue": "11",
+      "pages": "e70701"
+    },
     {
       "id": "paper-10-64898-2026-10-15-26365671",
       "type": "paper",

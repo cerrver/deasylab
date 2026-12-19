@@ -827,6 +827,125 @@
       "status": "excluded",
       "reason": "no mentee named on the page (checked 2026-11-22)",
       "date": "2026-11-22"
+    },
+    {
+      "url": "https://doi.org/10.1200/jco-25-02395",
+      "menteeId": "nitin-ohri",
+      "status": "added",
+      "reason": "co-author (20/29) on the NRG-LU002 randomized trial in J Clin Oncol; Montefiore Einstein affiliation confirmed in Europe PMC (MED 43071915)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1182/blood.2026036597",
+      "menteeId": "wei-zhao",
+      "status": "excluded",
+      "reason": "Zhao WL (Ruijin Hospital, Shanghai) is a different person",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1002/cam4.72585",
+      "menteeId": "gita-suneja",
+      "status": "excluded",
+      "reason": "middle author (8/12); Cancer Med not in venue list",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41591-026-04847-z",
+      "menteeId": "issam-el-naqa",
+      "status": "excluded",
+      "reason": "author correction, not a new paper",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.21203/rs.3.rs-10743890/v1",
+      "menteeId": "issam-el-naqa",
+      "status": "excluded",
+      "reason": "preprint (Research Square), senior author; listed for Joseph's decision 2026-12",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.oraloncology.2026.108255",
+      "menteeId": "andrew-hope",
+      "status": "excluded",
+      "reason": "middle author (6/25) in a field journal",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1158/1078-0432.ccr-26-3112",
+      "menteeId": "andrew-hope",
+      "status": "excluded",
+      "reason": "middle author (8/22) in Clin Cancer Res (MERIDIAN phase II trial); listed for Joseph's decision 2026-12",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1002/hed.70548",
+      "menteeId": "andrew-hope",
+      "status": "excluded",
+      "reason": "middle author (8/16) in a field journal",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41746-026-03181-5",
+      "menteeId": "yongxin-chen",
+      "status": "excluded",
+      "reason": "Chen Y (Stanford Radiation Oncology) is a different person",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1167/iovs.67.13.37",
+      "menteeId": "yongxin-chen",
+      "status": "excluded",
+      "reason": "Chen Y (optic nerve head atlas) is a different person",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.watres.2026.127243",
+      "menteeId": "yongxin-chen",
+      "status": "excluded",
+      "reason": "Chen Y (Georgia Tech environmental engineering) is a different person; corrigendum",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.ctro.2026.101355",
+      "menteeId": "lisanne-v-van-dijk",
+      "status": "excluded",
+      "reason": "middle author (5/11) in a field journal",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.21203/rs.3.rs-11927000/v1",
+      "menteeId": "zehor-belkatir",
+      "status": "excluded",
+      "reason": "preprint (Research Square), middle author",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.3389/fendo.2026.1979710",
+      "menteeId": "todd-schiller",
+      "status": "excluded",
+      "reason": "Schiller T: no affiliation or topical link to Todd Schiller (PixieBrix)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10479-026-07205-x",
+      "menteeId": "todd-schiller",
+      "status": "excluded",
+      "reason": "Schiller T: no affiliation or topical link to Todd Schiller (PixieBrix)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.mskcc.org/news-releases/msk-awards-and-appointments-november-2026",
+      "menteeId": "corey-weistuch",
+      "status": "excluded",
+      "reason": "no mentee or lab member named on the page (checked 2026-12-18)",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://healthcare.utah.edu/huntsmancancerinstitute/press-releases/2026/10/huntsman-cancer-institute-awards-and-appointments-fall-2026",
+      "menteeId": "gita-suneja",
+      "status": "excluded",
+      "reason": "same news as the ASTRO vice-chair item already in the feed (2026-08-19)",
+      "date": "2026-12-18"
     }
   ]
 }

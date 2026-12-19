@@ -1,9 +1,30 @@
 /* AUTO-GENERATED from data/mentee-news.json by gen-mentee-js.py — do not edit by hand. */
 window.MENTEE_NEWS_DATA = {
   "_note": "Deasy Lab 'Mentee News' feed. Items are appended by the weekly scheduled task after verification (each must have a direct URL). Institution shown on the site comes from data/mentees.json at render time.",
-  "updated": "2026-11-22",
+  "updated": "2026-12-18",
   "window": "rolling 24 months on the site; older items kept and shown via 'Show older items'",
   "items": [
+    {
+      "id": "nitin-ohri-jco-25-02395",
+      "menteeId": "nitin-ohri",
+      "mentee": "Nitin Ohri",
+      "type": "paper",
+      "title": "Multicenter Randomized Phase II Trial of Maintenance Systemic Therapy Versus Local Consolidative Therapy Plus Maintenance Systemic Therapy for Limited Metastatic Non-Small Cell Lung Cancer (NRG-LU002)",
+      "date": "2026-11-23",
+      "venue": "J Clin Oncol",
+      "url": "https://doi.org/10.1200/jco-25-02395",
+      "doi": "10.1200/jco-25-02395",
+      "authorsShort": "Iyengar P, Hu C, Gomez D, ... Ohri N, ... Bradley JD.",
+      "menteeRole": "co-author",
+      "summary": "For people whose non-small cell lung cancer has spread to only a few sites, treating those sites directly with radiation or surgery ('local consolidative therapy') has been proposed as a way to hold the disease back for longer. This NRG Oncology randomized phase II trial enrolled 215 patients at 68 centers whose disease was stable or responding after first-line treatment (90% of it immunotherapy-based) and compared maintenance drug therapy alone with local therapy followed by maintenance therapy. Adding local therapy did not improve progression-free or overall survival and caused more side effects, including more severe lung inflammation, so the authors conclude that better patient selection is needed.",
+      "added": "2026-12-18",
+      "flag": null,
+      "authors": "Iyengar P, Hu C, Gomez D, Timmerman R, Simone CB, Robinson C, Gerber DE, Waqar SN, Donington JS, Swisher SG, Weldon M, Wu J, Faller B, Rashdan S, Stephans KL, Samson P, Higgins KA, Nowak R, Hsu CC, Ohri N, Rosenberg S, Daugherty EC, Maraboyina S, Sampath S, Yechieli R, Alite F, Lyness JA, Bradley JD, NRG Oncology NRG-LU002 Collaborative Authors.",
+      "year": 2026,
+      "volume": null,
+      "issue": null,
+      "pages": "JCO2502395"
+    },
     {
       "id": "andrew-hope-radonc-2026-111862",
       "menteeId": "andrew-hope",
